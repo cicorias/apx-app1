@@ -1,0 +1,1 @@
+command: ["uvicorn", "ap_agent.backend.app:app", "--workers", "2"]
